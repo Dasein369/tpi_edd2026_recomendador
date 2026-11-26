@@ -1,8 +1,6 @@
 # Pixperience
 Sistema de recomendaciones de Videojuegos
 
-Trabajo Práctico Integrador (TPI) — Estructuras de Datos
-
 ## Estado del proyecto
 
 La terminal permite buscar, filtrar, explorar categorías, consultar el Top 15 y ver
